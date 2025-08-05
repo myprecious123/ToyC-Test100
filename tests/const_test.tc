@@ -1,0 +1,9 @@
+int main() {
+    int a = 10 * 5 + 3 * 7;
+    int b = a + 100 / 2 - 8;
+    int c = b * 2 + (a - 15) / 5;
+    int d = c + a * b - 50;
+    int e = d % 13 + (b / 2) * 3;
+    int f = e + d - c + b - a;
+    return f;
+}
